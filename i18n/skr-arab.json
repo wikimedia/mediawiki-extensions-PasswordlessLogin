@@ -1,8 +1,30 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"passwordlesslogin-login": "آپݨے سمارٹ فون نال لاگ ان تھیوو"
+	"passwordlesslogin-desc": "جڑے ہوئے آلے تے لاگ ان دی تصدیق کر کے پاس ورڈ دے بغیر لاگ ان کرݨ دا طریقہ مہیا کریندا ہے۔",
+	"passwordlesslogin-verify-request": "مہربانی کر کے اپݨے فون تے اپݨا لاگ ان تصدیق کرو۔",
+	"passwordlesslogin-error-no-authentication-workflow": "تصدیق دا عمل غیر متوقع طور تے مکمل تھی ڳیا۔",
+	"passwordlesslogin-no-challenge": "تصدیق کرݨ کیتے کوئی فعال چیلنج کائنی۔ مہربانی کر کے ول تصدیق کرݨ دی کوشش کرو۔",
+	"passwordlesslogin-verification-pending": "تصدیق اڄاں تئیں کائنی تھئی۔ مہربانی کر کے اپݨے جڑے ہوئے آلے تے اپݨی لاگ ان درخواست تصدیق کرو۔",
+	"passwordlesslogin-pair-device-step": "مہربانی کر کے اپݨا نواں آلا جوڑݨ دیاں ہدایتاں تے عمل کرو۔",
+	"passwordlesslogin-no-device-paired": "اڄاں تئیں کوئی آلا جڑیا کائنی۔",
+	"passwordlesslogin-verify-pair": "اساں تہاݙے آلے تے لاگ ان درخواست بھیڄی ہے تاں جو تصدیق تھی سڳے جو اوہ درست طور تے رجسٹرڈ ہے۔ مہربانی کر کے درخواست تصدیق کرو تے اڳوں ودھو۔",
+	"passwordlesslogin-pair-device": "پاس ورڈ دے بغیر لاگ ان کیتے آلا جوڑو",
+	"passwordlesslogin-login": "آپݨے سمارٹ فون نال لاگ ان تھیوو",
+	"passwordlesslogin-pair-step-1": "1. MediaWiki PasswordlessLogin ایپ ڈاؤن لوڈ کرو",
+	"passwordlesslogin-pair-step-2": "2. ایپ نال QR کوڈ اسکین کرو",
+	"passwordlesslogin-pair-step-3": "3. جݙاں ایپ ترتیب مکمل تھی ونڄے تاں اڳلے مرحلے تے ونڄو",
+	"passwordlesslogin-authentication-app": "تصدیق ایپ",
+	"apihelp-passwordlesslogin-summary": "پہلے بݨائے جوڑا ٹوکن کیتے نواں آلہ رجسٹر کرو۔",
+	"apihelp-passwordlesslogin-param-pairToken": "پہلے بݨایا جوڑا ٹوکن جیڑھا ݙسے آلہ کیڑھے ورتن آلے کیتے رجسٹر تھیوݨا ہے۔",
+	"apihelp-passwordlesslogin-param-deviceId": "منفرد آلہ شناخت کنندہ جیڑھا آلہ پچھاݨݨ تے آلے دے طے تھئے پیغام سسٹم نال اینکوں اطلاعاں بھیڄݨ کیتے ورتیا ونڄ سڳدے (جیویں Android آلیاں کیتے Firebase Cloud Messaging)۔",
+	"apihelp-passwordlesslogin-param-secret": "آلے تے بݨایا راز جیڑھا آلے کوں بھیڄے چیلنج دستخط کرݨ کیتے ورتیسی۔ ایہ راز لاگ ان درخواست چیلنج جواب تصدیق کرݨ کیتے ورتیندے تے اینکوں راز رکھݨا چاہیدے۔",
+	"apihelp-passwordlesslogin-verify-challenge-summary": "آلے کوں بھیڄی لاگ ان درخواست تصدیق کرو۔",
+	"apihelp-passwordlesslogin-verify-challenge-param-challenge": "اوہ چیلنج جیڑھا آلے کوں بھیڄیا ڳئے تے حل کرݨا چاہیدے۔",
+	"apihelp-passwordlesslogin-verify-challenge-param-response": "چیلنج دا جواب (حل)۔ حل ایہ ہووݨا چاہیدے:<br />&#160;1. دستخط الگورتھم دے طور تے SHA512 نال HMAC<br />&#160;2. ہم آہنگ کنجی مواد دے طور تے پہلے سانجھا راز<br />&#160;3. MAC ڈیٹا بائٹ صف دے طور تے چیلنج ہے<br />&#160;4. جواب ہیکساڈیسیمل سٹرنگ ہووݨا چاہیدے<br />&#160;5. جواب چھوٹے اکھراں وچ ہووݨا چاہیدے",
+	"apihelp-passwordlesslogin-verify-login-summary": "چیک کرو لاگ ان درخواست آلے پہلے تصدیق کر ݙتی ہے یا کائنی۔"
 }
